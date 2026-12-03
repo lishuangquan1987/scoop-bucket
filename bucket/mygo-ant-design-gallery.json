@@ -7,7 +7,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-windows-amd64.zip",
-      "hash": "d88721b10d7af2edb022b25fb7f8595b12e816ceaefad0f4fc6a66cc9a3d4893"
+      "hash": "a8811892f4d00cf4a796d208f4e431dc248f6a9b711e9a9108624b853bbabf53"
     }
   },
   "extract_dir": "mygo-ant-design-gallery-0.7.0-windows-amd64",
